@@ -31,7 +31,7 @@ From the repository root, with Python 3 and Bluetooth available:
 cd GUI
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install bleak PySide6 pyautogui
+python -m pip install -r ../requirements.txt
 python GUI.py
 ```
 

@@ -29,7 +29,7 @@ class ConnectThread(QThread):
 
     async def check_uuids(self, client):
         try:
-            services = await client.get_services()
+            services = client.services
             for service in services:
                 if service.uuid == SERVICE_UUID:
                     characteristics = [char.uuid for char in service.characteristics]
